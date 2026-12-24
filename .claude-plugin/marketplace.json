@@ -7,14 +7,14 @@
   "plugins": [
     {
       "name": "ko-writer",
-      "description": "공지, 메일, 메신저, 보고, 회의 정리 같은 업무 글을 읽는 사람이 바로 이해하고 움직일 수 있게 고친다.",
+      "description": "공지, 메일, 메신저, 보고 같은 업무 글을 읽는 사람이 바로 이해하고 움직일 수 있게 고친다. 녹취록, 메모, 채팅으로 결정한 것과 할 일이 먼저 보이는 회의록을 쓴다.",
       "source": "./",
       "strict": false,
       "skills": ["./Write/Work"],
       "homepage": "https://github.com/toypilot/KO_Writer",
       "repository": "https://github.com/toypilot/KO_Writer",
       "license": "MIT",
-      "keywords": ["korean", "writing", "business", "윤문", "업무 글"]
+      "keywords": ["korean", "writing", "business", "meeting-minutes", "윤문", "업무 글", "회의록"]
     }
   ]
 }
