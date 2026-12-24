@@ -153,6 +153,7 @@ claude plugin update ko-writer@ko-writer
 ```text
 KO_Writer/
 ├── README.md
+├── LICENSE                            MIT 라이선스
 ├── REFERENCES.md                      참고 자료 목록
 ├── .claude-plugin/
 │   └── marketplace.json               Claude Code 설치 정보
@@ -182,4 +183,6 @@ claude plugin validate .
 
 ## 라이선스
 
-아직 정하지 않았습니다.
+[MIT 라이선스](LICENSE)를 따릅니다. 저작권 표시와 라이선스 문구를 남기면 누구나 쓰고, 고치고, 다시 나눠 줄 수 있습니다.
+
+[참고 자료 목록](REFERENCES.md)에 링크한 자료와 책에는 이 라이선스가 적용되지 않습니다. 저작권은 각각 펴낸 곳에 있습니다.

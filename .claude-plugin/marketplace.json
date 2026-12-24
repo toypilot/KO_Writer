@@ -13,6 +13,7 @@
       "skills": ["./Write/Work"],
       "homepage": "https://github.com/toypilot/KO_Writer",
       "repository": "https://github.com/toypilot/KO_Writer",
+      "license": "MIT",
       "keywords": ["korean", "writing", "business", "윤문", "업무 글"]
     }
   ]
