@@ -1,0 +1,19 @@
+{
+  "name": "ko-writer",
+  "description": "한글 글쓰기를 돕는 Claude 스킬 모음",
+  "owner": {
+    "name": "toypilot"
+  },
+  "plugins": [
+    {
+      "name": "ko-writer",
+      "description": "공지, 메일, 메신저, 보고, 회의 정리 같은 업무 글을 읽는 사람이 바로 이해하고 움직일 수 있게 고친다.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./Write/Work"],
+      "homepage": "https://github.com/toypilot/KO_Writer",
+      "repository": "https://github.com/toypilot/KO_Writer",
+      "keywords": ["korean", "writing", "business", "윤문", "업무 글"]
+    }
+  ]
+}
