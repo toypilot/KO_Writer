@@ -1,13 +1,13 @@
 {
   "name": "ko-writer",
-  "description": "한글 글쓰기를 돕는 Claude 스킬 모음",
+  "description": "업무용 한글 문서 작성을 지원하는 Claude 스킬 모음",
   "owner": {
     "name": "toypilot"
   },
   "plugins": [
     {
       "name": "ko-writer",
-      "description": "공지, 메일, 메신저, 보고 같은 업무 글을 읽는 사람이 바로 이해하고 움직일 수 있게 고친다. 녹취록, 메모, 채팅으로 결정한 것과 할 일이 먼저 보이는 회의록을 쓴다.",
+      "description": "공지, 메일, 메신저, 보고서 같은 업무 글을 읽는 사람이 바로 이해하고 업무를 처리할 수 있게 수정한다. 녹취록, 메모, 채팅 기록으로 결정 사항과 할 일이 먼저 보이는 회의록을 작성한다.",
       "source": "./",
       "strict": false,
       "skills": ["./Write/Work"],
